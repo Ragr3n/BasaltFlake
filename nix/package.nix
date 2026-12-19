@@ -48,8 +48,8 @@ backendStdenv.mkDerivation {
 
   buildInputs = with cudaPackages; [
     cuda_cudart
-    cuda_cccl
-    cuda_nvtx
+    cccl
+    nvtx
     libcublas
   ];
 
